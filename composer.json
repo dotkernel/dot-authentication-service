@@ -15,7 +15,7 @@
         "laminas/laminas-servicemanager": "^3.11.2",
         "laminas/laminas-hydrator": "^4.3.1",
         "dotkernel/dot-authentication": "^2.1",
-        "laminas/laminas-authentication": "2.16.0",
+        "laminas/laminas-authentication": "2.19.1",
         "laminas/laminas-db": "^2.15.0",
         "laminas/laminas-session": "^2.12.1",
         "laminas/laminas-psr7bridge": "^1.6.0"
